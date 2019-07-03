@@ -262,3 +262,54 @@ data:
 ```
 ***
 
+# BanWave
+This is a feature that allows automatic banning off many cheaters at once. Instead of instantly banning when detected, you can mask the reason the cheater got banned by banning just a little bit later.
+
+***
+### Toggle
+This is where you can toggle automatic banwaves on or off.
+
+#### Example
+```
+banwave:
+  enabled: false
+```
+
+***
+### Broadcast
+You can broadcast the bans of each player in the chat with your own customizable message. This is the field where you can toggle it off or on.
+
+#### Example
+```
+banwave:
+  broadcast: false
+```
+
+***
+### Message Administrators
+This is a field where it will message people with the permission to start banwaves key information that would normally only be printed to console.
+
+#### Example
+```
+banwave:
+  messageAdmins: true
+```
+
+***
+### Ban Instantly
+This is where you can choose to have a delay in between player bans or have everyone who is queued in the banwave just to be banned instantly. A delay is usually nice for fun server events.
+
+#### Example
+banwave:
+  banInstantly: true
+```
+
+***
+### Punishment Command
+This is the command that will be run on the players queued for the banwave.
+
+#### Example
+banwave:
+  punishCommand: ban %player% [Kauri] Judgement Day
+
+***
